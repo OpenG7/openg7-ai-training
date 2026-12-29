@@ -1,0 +1,206 @@
+[
+  {
+    "path": "archive/sources/AGENTS.openg7-funding-platform.md",
+    "sha256": "e036ba47a42f86fb832d020540667e02d174354da10aa057b3a420be34189caa",
+    "bytes": 45912,
+    "source": {
+      "name": "AGENTS.openg7-funding-platform.md",
+      "library_id": "libfile_0f00134db18c81919abd377f902279a5",
+      "library_path": "/AGENTS.openg7-funding-platform.md",
+      "url": "https://chatgpt.com/library?file_id=libfile_0f00134db18c81919abd377f902279a5&account_id=personal",
+      "created_at": "2026-07-19T00:31:40.731398Z",
+      "modified_at": "2026-07-19T00:31:40.731792Z",
+      "version_id": null,
+      "size_bytes": 45912,
+      "thread_id": "6a5bf021-db98-83e8-9a3c-0cb60da285ac"
+    },
+    "role": "reference_historique_non_entrainement"
+  },
+  {
+    "path": "archive/sources/ARCHITECTURE.openg7-funding-platform.md",
+    "sha256": "95c2d6670737540982da0548eb31ec3389f8302160b322c02be9cb201caaa908",
+    "bytes": 60698,
+    "source": {
+      "name": "ARCHITECTURE.openg7-funding-platform.md",
+      "library_id": "libfile_409fbe8162948191b0bbc814bb05a9a8",
+      "library_path": "/ARCHITECTURE.openg7-funding-platform.md",
+      "url": "https://chatgpt.com/library?file_id=libfile_409fbe8162948191b0bbc814bb05a9a8&account_id=personal",
+      "created_at": "2026-07-19T00:20:36.864302Z",
+      "modified_at": "2026-07-19T00:20:36.864643Z",
+      "version_id": null,
+      "size_bytes": 60698,
+      "thread_id": "6a5bf021-db98-83e8-9a3c-0cb60da285ac"
+    },
+    "role": "reference_historique_non_entrainement"
+  },
+  {
+    "path": "archive/sources/OpenG7/maquette-funding-chaine-de-montage.html",
+    "sha256": "edc28e508c9109646b9b84786bce133fc27a69a5d6b2d7c41baba942ee41e7a7",
+    "bytes": 76105,
+    "source": {
+      "name": "maquette-funding-chaine-de-montage.html",
+      "library_id": "libfile_fde3_f-5fae4aaf223c81919f5d6c20d0859fca_d437db2f1fb48191a0734b81be1b70a9",
+      "library_path": "/OpenG7/maquette-funding-chaine-de-montage.html",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-5fae4aaf223c81919f5d6c20d0859fca_d437db2f1fb48191a0734b81be1b70a9&account_id=personal",
+      "created_at": "2026-12-13T15:20:33.338638Z",
+      "modified_at": "2026-12-13T15:20:33.338638Z",
+      "version_id": "0",
+      "size_bytes": 76105,
+      "thread_id": "6b1eb51d-2af4-83e9-a0f9-583d4194ec66"
+    },
+    "role": "reference_historique_non_entrainement"
+  },
+  {
+    "path": "archive/sources/OpenG7 Civil Defense/openg7-guide-administratif-v3-complet.zip",
+    "sha256": "b6ae145f02d57793483cd82d47476dffa75319054d73e5039527493725fbd4b9",
+    "bytes": 1523314,
+    "source": {
+      "name": "openg7-guide-administratif-v3-complet.zip",
+      "library_id": "libfile_fde3_f-715700960a4c8191a5b60b7f3da77cd1_d437db2f1fb48191a0734b81be1b70a9",
+      "library_path": "/OpenG7 Civil Defense/openg7-guide-administratif-v3-complet.zip",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-715700960a4c8191a5b60b7f3da77cd1_d437db2f1fb48191a0734b81be1b70a9&account_id=personal",
+      "created_at": "2026-10-20T04:13:11.134447Z",
+      "modified_at": "2026-10-20T04:13:11.134447Z",
+      "version_id": "0",
+      "size_bytes": 1523314,
+      "thread_id": "6acfeec1-a3cc-83e8-bbe8-32fbf677bcfc"
+    },
+    "role": "reference_historique_non_entrainement"
+  },
+  {
+    "path": "archive/sources/OpenG7 Civil Defense/openg7-guide-codex-instructions-v3-1.zip",
+    "sha256": "192892ed626a9869d757d8e7e49f96b299a1537d5ea41580cc1ae7677f88c4dd",
+    "bytes": 1806786,
+    "source": {
+      "name": "openg7-guide-codex-instructions-v3-1.zip",
+      "library_id": "libfile_fde3_f-1e2936da3504819187475aec6ff633c2_d437db2f1fb48191a0734b81be1b70a9",
+      "library_path": "/OpenG7 Civil Defense/openg7-guide-codex-instructions-v3-1.zip",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-1e2936da3504819187475aec6ff633c2_d437db2f1fb48191a0734b81be1b70a9&account_id=personal",
+      "created_at": "2026-10-20T04:34:22.419626Z",
+      "modified_at": "2026-10-20T04:34:22.419626Z",
+      "version_id": "0",
+      "size_bytes": 1806786,
+      "thread_id": "6acfeec1-a3cc-83e8-bbe8-32fbf677bcfc"
+    },
+    "role": "reference_historique_non_entrainement"
+  },
+  {
+    "path": "archive/sources/OpenG7 Civil Defense/openg7-guide-codex-instructions-v3-2.zip",
+    "sha256": "648e5ad95a94192836b97614b0195e7a0943af8c94ed39ea3fc8dccf697ba933",
+    "bytes": 1846597,
+    "source": {
+      "name": "openg7-guide-codex-instructions-v3-2.zip",
+      "library_id": "libfile_fde3_f-c5d08c18557481918ebf1940baa8daea_d437db2f1fb48191a0734b81be1b70a9",
+      "library_path": "/OpenG7 Civil Defense/openg7-guide-codex-instructions-v3-2.zip",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-c5d08c18557481918ebf1940baa8daea_d437db2f1fb48191a0734b81be1b70a9&account_id=personal",
+      "created_at": "2026-10-20T04:58:17.628801Z",
+      "modified_at": "2026-10-20T04:58:17.628801Z",
+      "version_id": "0",
+      "size_bytes": 1846597,
+      "thread_id": "6acfeec1-a3cc-83e8-bbe8-32fbf677bcfc"
+    },
+    "role": "reference_historique_non_entrainement"
+  },
+  {
+    "path": "archive/sources/OpenG7 Civil Defense/openg7-guide-reponse-blueprint-pack-final.zip",
+    "sha256": "cc75139e8672ffe06f0e5bc7df48fd574181c56b84e372f81fa525b5474f77f7",
+    "bytes": 2163124,
+    "source": {
+      "name": "openg7-guide-reponse-blueprint-pack-final.zip",
+      "library_id": "libfile_fde3_f-9c5be54ae40c81919001a1cb77419fa9_d437db2f1fb48191a0734b81be1b70a9",
+      "library_path": "/OpenG7 Civil Defense/openg7-guide-reponse-blueprint-pack-final.zip",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-9c5be54ae40c81919001a1cb77419fa9_d437db2f1fb48191a0734b81be1b70a9&account_id=personal",
+      "created_at": "2026-10-20T02:08:24.632685Z",
+      "modified_at": "2026-10-20T02:08:24.632685Z",
+      "version_id": "0",
+      "size_bytes": 2163124,
+      "thread_id": "6acfeec1-a3cc-83e8-bbe8-32fbf677bcfc"
+    },
+    "role": "reference_historique_non_entrainement"
+  },
+  {
+    "path": "archive/sources/OpenG7 Civil Defense/openg7-guide-ux-v2-pack.zip",
+    "sha256": "9ea46dfc4453775b1d8d21300c4d63ca5f7e2d72da2a8f520b379f9e93ac29b3",
+    "bytes": 14257,
+    "source": {
+      "name": "openg7-guide-ux-v2-pack.zip",
+      "library_id": "libfile_fde3_f-a48c9d11f5f08191b6769cea4f5db6b6_d437db2f1fb48191a0734b81be1b70a9",
+      "library_path": "/OpenG7 Civil Defense/openg7-guide-ux-v2-pack.zip",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-a48c9d11f5f08191b6769cea4f5db6b6_d437db2f1fb48191a0734b81be1b70a9&account_id=personal",
+      "created_at": "2026-10-20T01:50:25.060609Z",
+      "modified_at": "2026-10-20T01:50:25.060609Z",
+      "version_id": "0",
+      "size_bytes": 14257,
+      "thread_id": "6acfeec1-a3cc-83e8-bbe8-32fbf677bcfc"
+    },
+    "role": "reference_historique_non_entrainement"
+  },
+  {
+    "path": "archive/sources/OpenG7 Civil Defense/openg7-ux-unification-pack-v1.zip",
+    "sha256": "e165d0d5e0b9a2b2e0510b47736d68411532a04c14d88af65debdc5d6e3717e6",
+    "bytes": 68086,
+    "source": {
+      "name": "openg7-ux-unification-pack-v1.zip",
+      "library_id": "libfile_fde3_f-c7e0a25741ac8191a2254f26a168e88d_d437db2f1fb48191a0734b81be1b70a9",
+      "library_path": "/OpenG7 Civil Defense/openg7-ux-unification-pack-v1.zip",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-c7e0a25741ac8191a2254f26a168e88d_d437db2f1fb48191a0734b81be1b70a9&account_id=personal",
+      "created_at": "2026-10-19T01:25:32.716889Z",
+      "modified_at": "2026-10-19T01:25:32.716889Z",
+      "version_id": "0",
+      "size_bytes": 68086,
+      "thread_id": "6acfeec1-a3cc-83e8-bbe8-32fbf677bcfc"
+    },
+    "role": "reference_historique_non_entrainement"
+  },
+  {
+    "path": "archive/sources/OpenG7_Dossier_Codex_Illustre.html",
+    "sha256": "a923fbad91ad002030dc1b1ccd28739273f6c67141cf0340099d97b409f94e76",
+    "bytes": 22426535,
+    "source": {
+      "name": "OpenG7_Dossier_Codex_Illustre.html",
+      "library_id": "libfile_da1b1c336774819197e2638dd8dc2f32",
+      "library_path": "/OpenG7_Dossier_Codex_Illustre.html",
+      "url": "https://chatgpt.com/library?file_id=libfile_da1b1c336774819197e2638dd8dc2f32&account_id=personal",
+      "created_at": "2026-10-24T02:10:36.042810Z",
+      "modified_at": "2026-10-25T01:59:17.284297Z",
+      "version_id": "1",
+      "size_bytes": 22426535,
+      "thread_id": "6adc0316-1b08-83ea-838e-b69091de96b3"
+    },
+    "role": "reference_historique_non_entrainement"
+  },
+  {
+    "path": "archive/sources/OpenG7_Dossier_Complet_Codex_Prestations_v1.zip",
+    "sha256": "c917eae7a252deba4e10f0dddd3cf1a794dbef53568b16dd94d7452feb37fad4",
+    "bytes": 12635133,
+    "source": {
+      "name": "OpenG7_Dossier_Complet_Codex_Prestations_v1.zip",
+      "library_id": "libfile_8781e9a744f88191aedc65f592fd91c8",
+      "library_path": "/OpenG7_Dossier_Complet_Codex_Prestations_v1.zip",
+      "url": "https://chatgpt.com/library?file_id=libfile_8781e9a744f88191aedc65f592fd91c8&account_id=personal",
+      "created_at": "2026-10-24T02:10:35.278482Z",
+      "modified_at": "2026-10-24T02:10:35.278482Z",
+      "version_id": null,
+      "size_bytes": 12635133,
+      "thread_id": "6adc0316-1b08-83ea-838e-b69091de96b3"
+    },
+    "role": "reference_historique_non_entrainement"
+  },
+  {
+    "path": "archive/sources/retours/reponse-codex-openg7-guide-v3-2.md",
+    "sha256": "edfb3cb5d94c5f449e65fe7cbe4a586446612b632862294ef402ccf538406121",
+    "bytes": 4459,
+    "source": {
+      "name": "reponse-codex-openg7-guide-v3-2.md",
+      "library_id": "libfile_fde3_f-bd26d33aa49c819196cadb67ac2f2d99_d437db2f1fb48191a0734b81be1b70a9",
+      "library_path": "/OpenG7 Civil Defense/reponse-codex-openg7-guide-v3-2.md",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-bd26d33aa49c819196cadb67ac2f2d99_d437db2f1fb48191a0734b81be1b70a9&account_id=personal",
+      "created_at": "2026-10-20T04:58:20.169649Z",
+      "modified_at": "2026-10-20T04:58:20.169649Z",
+      "version_id": "0",
+      "size_bytes": 4459,
+      "thread_id": "6acfeec1-a3cc-83e8-bbe8-32fbf677bcfc"
+    },
+    "role": "reponse_de_ChatGPT_a_la_revue_de_Codex_pas_sortie_brute_de_Codex"
+  }
+]
